@@ -10,13 +10,20 @@ TaskVibe is an earlier PHP workforce-management project. This repository contain
 | [Admin area](admin/) | Separate administrative pages |
 | [Project overview (PDF)](TaskVibe.pdf) | Earlier design and project context |
 
-## Run the Leave Desk showcase
+## Try the Leave Desk showcase
 
-The [Leave Desk](showcase/) is a runnable PHP upgrade of the existing leave workflow. It includes a demo employee request, a separate review queue, and scoped activity history. Follow its local setup guide and use synthetic data only. The original application is preserved.
+The [Leave Desk](showcase/) is a runnable PHP upgrade of the existing leave workflow. It includes a demo employee request, a separate review queue, and scoped activity history. It uses PHP with PDO SQLite and fictional roles. Follow the local setup guide; this is not a hosted demo or a production login.
 
-## Project status
+1. **Mika (employee):** submit a three-day annual leave request.
+2. **Tari (employee):** verify Mika’s request and activity are not visible.
+3. **Nora (reviewer):** open the pending queue and approve the request.
+4. **Mika:** verify the approved status and one decision in the history. The workflow tests also cover exact decision retries and rollback if history cannot be saved.
 
-This is a source walkthrough of a legacy project, not a production deployment guide. A repeatable database setup and automated test run have not been verified. Review authentication, database queries and configuration before any deployment; use only disposable local data for evaluation.
+Run `php showcase/tests/workflow.php` from the repository root to check the core workflow. The original application is preserved.
+
+## Legacy app status
+
+The notes below describe the original application, not the runnable Leave Desk showcase. The legacy app is a source walkthrough, not a production deployment guide. A repeatable database setup and automated test run have not been verified. Review authentication, database queries and configuration before any deployment; use only disposable local data for evaluation.
 
 ## Original project notes
 
