@@ -10,6 +10,10 @@ TaskVibe is an earlier PHP workforce-management project. This repository contain
 | [Admin area](admin/) | Separate administrative pages |
 | [Project overview (PDF)](TaskVibe.pdf) | Earlier design and project context |
 
+## Run the Leave Desk showcase
+
+The [Leave Desk](showcase/) is a runnable PHP upgrade of the existing leave workflow. It includes a demo employee request, a separate review queue, and scoped activity history. Follow its local setup guide and use synthetic data only. The original application is preserved.
+
 ## Project status
 
 This is a source walkthrough of a legacy project, not a production deployment guide. A repeatable database setup and automated test run have not been verified. Review authentication, database queries and configuration before any deployment; use only disposable local data for evaluation.
