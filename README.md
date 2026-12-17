@@ -1,3 +1,21 @@
+# TaskVibe
+
+TaskVibe is an earlier PHP workforce-management project. This repository contains employee and administration pages, including task tracking and leave requests.
+
+| Start here | What to look for |
+| --- | --- |
+| [User dashboard](user_dashboard.php) | Employee-facing navigation |
+| [Assigned tasks](task.php) and [task updates](update_task.php) | How task records are presented and updated |
+| [Leave request](apply_leave.php) and [leave status](leave_status.php) | Request and status screens |
+| [Admin area](admin/) | Separate administrative pages |
+| [Project overview (PDF)](TaskVibe.pdf) | Earlier design and project context |
+
+## Project status
+
+This is a source walkthrough of a legacy project, not a production deployment guide. A repeatable database setup and automated test run have not been verified. Review authentication, database queries and configuration before any deployment; use only disposable local data for evaluation.
+
+## Original project notes
+
 Organizations with Seamless Workforce Management with Taskvibe
 
 TaskVibe  is a comprehensive task management application tailored to meet the unique needs of organizations in managing their workforce efficiently. With powerful features designed for collaboration, productivity, and organization TaskVibe  simplifies workforce management, ensuring smooth operations and optimal productivity.
